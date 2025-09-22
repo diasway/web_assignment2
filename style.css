@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #faf6f0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-weight: bold;
+  color: #5D4037;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+a {
+  color: #8D6E63;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #D7CCC8;
+  text-decoration: underline;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  flex: 1;
+}
+
+#main-header {
+  background-color: #5D4037;
+  color: #D7CCC8;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+#main-header h1 {
+  color: #D7CCC8;
+  font-size: 40px;
+  margin: 0;
+  padding: 10px 0;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.main-nav {
+  background-color: #5D4037;
+  padding: 15px 0;
+  text-align: center;
+}
+
+.main-nav a {
+  color: #D7CCC8;
+  padding: 10px 20px;
+  margin: 0 10px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.main-nav a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  text-decoration: underline;
+}
+
+.section-box {
+  margin: 40px 0;
+  padding: 25px;
+  border: 1px solid #d7ccc8;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.highlighted-section {
+  background-color: #efebe9;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.highlighted-text {
+  color: #8B4513;
+  font-weight: bold;
+}
+
+.menu-img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.circular-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 20px auto;
+}
+
+.form-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #d7ccc8;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.form-button {
+  background-color: #8D6E63;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.form-button:hover {
+  background-color: #6d4c41;
+}
+
+.tea-category::before {
+  content: "✦ ";
+  color: #8D6E63;
+}
+
+footer {
+  background-color: #5D4037;
+  color: #D7CCC8;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    padding: 10px;
+  }
+
+  #main-header h1 {
+    font-size: 32px;
+  }
+
+  .main-nav a {
+    display: block;
+    margin: 8px 0;
+    padding: 12px;
+  }
+}
